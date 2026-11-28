@@ -1,4 +1,4 @@
-const C='t26-v26-1128-2';
+const C='t26-v27-login-fix';
 const A=['manifest.webmanifest','Tokyo_Travel_2026.pdf'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(A)).catch(()=>{}))});
 self.addEventListener('activate',e=>e.waitUntil(Promise.all([self.clients.claim(),caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==C).map(k=>caches.delete(k))))])));

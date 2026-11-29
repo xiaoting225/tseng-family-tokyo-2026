@@ -237,7 +237,7 @@ const family=['爸爸','媽媽','姊姊','弟弟'];
 let activePerson=null,currentUser=null,auth=null,db=null,unsubs=[],firebaseReady=false;
 const fbConfig={apiKey:'AIzaSyDjcnNASfWe_QeLFEZ0rYFN0g-03wNgE08',authDomain:'tseng-family-tokyo-2026.firebaseapp.com',projectId:'tseng-family-tokyo-2026',storageBucket:'tseng-family-tokyo-2026.firebasestorage.app',messagingSenderId:'326456648997',appId:'1:326456648997:web:8c508572dd7d13262566cc'};
 const $=id=>document.getElementById(id), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const familyRoles={'QIvnb9IcYzeIefA058vYbcreBr32':'爸爸','dTcJdTS6VyOCkgmWMpreKrzhDRh1':'媽媽','oLBrWkWAM8VNnvqEg7Oa0EQGILz1':'姊姊','okiyy9aMJDOtpClyoxiTrt2THBk1':'弟弟'};
+const familyRoles={'QIvnb9IcYzeIefA058vYbcreBr32':'爸爸','dTcJdTS6VyOCkgmWMpreKrzhDRh1':'媽媽','oLBrWkWAM8VNnvqEg7Oa0EQGILz1':'姊姊','okiyy9aMJDOtpClyoxjTrt2THBk1':'弟弟'};
 function role(){return currentUser?familyRoles[currentUser.uid]||'':''}
 function setStatus(text,state=''){ $('syncStatus').innerHTML=`<span class="syncdot ${state}"></span>${esc(text)}` }
 function renderRoles(){const b=$('roleBar'); if(!b)return;b.innerHTML=family.map(n=>`<button type="button" class="${role()===n?'sel':''}" onclick="setRole('${n}')">${n}</button>`).join('')}
